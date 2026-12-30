@@ -1,11 +1,13 @@
-print("========== MY INTRODUCTION ==========")
 
-print("Hello Everyone!")
-print("My name is Ramya.")
-print("I am an ECE student.")
-print("I am interested in semiconductors.")
-print("I am learning Python Programming.")
-print("My goal is to improve my technical skills.")
-print("Thank You!")
+
+Hi, I'm Ramya, an ECE student interested in semiconductors.
+
+
+- BJT transistor calculator
+- LED resistor calculator
+- PN junction diode
+- Gas leakage detection (simulation)
+- Smart irrigation (simulation)
+- Hello World and introduction
 
 
