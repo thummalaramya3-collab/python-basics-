@@ -2,10 +2,9 @@
 print("     SMART IRRIGATION SYSTEM")
 
 
-# Get soil moisture level
+
 moisture = int(input("Enter soil moisture (0-100): "))
 
-# Check moisture level
 if moisture < 0 or moisture > 100:
     print("Invalid moisture value!")
 
