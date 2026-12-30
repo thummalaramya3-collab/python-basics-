@@ -4,13 +4,10 @@ print("    BJT TRANSISTOR CALCULATOR")
 ib = float(input("Enter Base Current (in microampere): "))
 beta = float(input("Enter Current Gain (Beta): "))
 
-# Convert microampere to ampere
-ib = ib / 1000000
 
-# Calculate collector current
+ib = ib / 1000000
 ic = beta * ib
 
-# Calculate emitter current
 ie = ib + ic
 
 print("\n------ RESULTS ------")
