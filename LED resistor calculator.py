@@ -1,7 +1,6 @@
 
 print("     LED RESISTOR CALCULATOR")
 
-
 Vs = float(input("Enter Supply Voltage (V): "))
 Vf = float(input("Enter LED Forward Voltage (V): "))
 I = float(input("Enter LED Current (mA): "))
